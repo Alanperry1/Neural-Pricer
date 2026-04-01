@@ -1,4 +1,4 @@
-# options\_nn
+# NeuralPricer
 
 A neural network pipeline for pricing American-style equity options. The model learns to price calls and puts from market data fetched via Yahoo Finance, benchmarks itself against the Cox–Ross–Rubinstein (CRR) binomial tree, and exposes a command-line interface for the full workflow: fetch → preprocess → train → evaluate → greeks.
 
